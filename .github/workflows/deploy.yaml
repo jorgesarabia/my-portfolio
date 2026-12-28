@@ -1,11 +1,16 @@
-# Se dispara manualmente (por si se quiere probar algo desde una rama)
-# También automáticamente al publicar una versión.
+# Deploys on every push to main (changes reach main through a PR).
+# Can also be run manually, e.g. to try something from another branch.
 name: Deploy to FTP
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
-  release:
-    types: [published]
+
+# One deploy at a time: two FTP uploads to the same folder could mix files.
+concurrency:
+  group: deploy-ftp
+  cancel-in-progress: false
 
 jobs:
   deploy:
