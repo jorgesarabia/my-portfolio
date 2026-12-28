@@ -1,0 +1,58 @@
+---
+import IzgadLayout from "@/layouts/IzgadLayout.astro";
+import { izgadBusiness as business } from "@/lib/izgad";
+---
+
+<IzgadLayout
+  title="Izgad: atención por WhatsApp para negocios"
+  description="Izgad ayuda a pequeños negocios de Argentina y Paraguay a atender a sus clientes por WhatsApp."
+>
+  <h1>Izgad</h1>
+  <p class="lead">
+    Un sistema para que los negocios de Argentina y Paraguay atiendan a sus
+    clientes por WhatsApp de forma ordenada y en equipo.
+  </p>
+
+  <h2>Qué permite hacer</h2>
+  <ul>
+    <li>
+      Atender entre varias personas los mensajes que llegan a un mismo número,
+      desde una bandeja compartida.
+    </li>
+    <li>
+      Responder automáticamente con una bienvenida, un menú de opciones y un
+      aviso fuera de horario, y pasar el chat a una persona cuando hace falta.
+    </li>
+    <li>Guardar los contactos con notas y etiquetas.</li>
+    <li>
+      Enviar plantillas de mensaje a los clientes, y dejar de hacerlo con
+      quienes pidan la baja.
+    </li>
+  </ul>
+
+  <h2>Cómo funciona</h2>
+  <p>
+    Cada negocio conecta su propio número mediante la plataforma oficial de
+    WhatsApp Business, de Meta. Sus conversaciones y contactos están separados
+    de los de los demás negocios.
+  </p>
+  <p>
+    Izgad está en desarrollo. Para conocerlo o hacer una consulta, escribinos
+    por email.
+  </p>
+
+  <h2>Datos del negocio</h2>
+  <dl>
+    <div><dt>Responsable</dt><dd>{business.legalName}</dd></div>
+    <div><dt>Ubicación</dt><dd>{business.location}</dd></div>
+    <div>
+      <dt>Email</dt>
+      <dd><a href={`mailto:${business.email}`}>{business.email}</a></dd>
+    </div>
+  </dl>
+
+  <p class="muted">
+    Izgad es un producto de {business.legalName}. Es independiente de Meta y de
+    WhatsApp, que son marcas de Meta Platforms, Inc.
+  </p>
+</IzgadLayout>

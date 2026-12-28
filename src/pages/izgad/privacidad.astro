@@ -1,0 +1,137 @@
+---
+import IzgadLayout from "@/layouts/IzgadLayout.astro";
+import { izgadBusiness as business } from "@/lib/izgad";
+---
+
+<IzgadLayout
+  title="Política de privacidad de Izgad"
+  description="Qué datos usa Izgad, para qué, con quién se comparten y cómo pedir que se eliminen."
+>
+  <h1>Política de privacidad de Izgad</h1>
+  <p class="muted">Última actualización: 28 de diciembre de 2026</p>
+
+  <p>
+    Izgad es un sistema con el que los negocios atienden a sus clientes por
+    WhatsApp. Esta política explica qué datos usa, para qué y cómo pedir que se
+    eliminen.
+  </p>
+
+  <h2>Quién es responsable</h2>
+  <p>
+    Izgad es un producto de {business.legalName}, con domicilio en {
+      business.location
+    }. Contacto:
+    <a href={`mailto:${business.email}`}>{business.email}</a>.
+  </p>
+  <p>
+    Cuando le escribís por WhatsApp a un negocio que usa Izgad, ese negocio
+    decide para qué se usan tus datos. Izgad los guarda y procesa por encargo
+    suyo.
+  </p>
+
+  <h2>Qué datos usamos</h2>
+  <p><strong>De las personas que escriben a un negocio:</strong></p>
+  <ul>
+    <li>Número de teléfono y nombre de perfil de WhatsApp.</li>
+    <li>
+      Mensajes enviados y recibidos, con su fecha y estado (enviado, entregado o
+      leído). De las fotos, audios y otros archivos guardamos solo el tipo y un
+      identificador, no el archivo.
+    </li>
+    <li>
+      Notas y etiquetas que agrega el negocio, y si la persona pidió no recibir
+      más mensajes.
+    </li>
+  </ul>
+  <p><strong>De los negocios y su equipo:</strong></p>
+  <ul>
+    <li>
+      Nombre del negocio, país, zona horaria y configuración de sus respuestas.
+    </li>
+    <li>
+      Número de WhatsApp conectado, sus identificadores y la credencial de
+      acceso que entrega Meta.
+    </li>
+    <li>Nombre y email de cada usuario, y su contraseña protegida.</li>
+    <li>
+      Registro de acciones importantes, como inicios de sesión y cambios de
+      configuración, que puede incluir la dirección IP.
+    </li>
+  </ul>
+
+  <h2>Para qué los usamos</h2>
+  <ul>
+    <li>Recibir, mostrar y enviar los mensajes de cada negocio.</li>
+    <li>Enviar las respuestas automáticas que el negocio configura.</li>
+    <li>Dar acceso a los usuarios y proteger las cuentas.</li>
+    <li>Detectar y corregir errores.</li>
+  </ul>
+  <p>
+    No vendemos datos personales, no los usamos para publicidad propia ni de
+    terceros y no los usamos para entrenar modelos de inteligencia artificial.
+  </p>
+
+  <h2>Con quién se comparten</h2>
+  <ul>
+    <li>
+      <strong>El negocio</strong> al que le escribiste: su equipo ve la
+      conversación. Los demás negocios que usan Izgad no.
+    </li>
+    <li>
+      <strong>Meta</strong>, que opera WhatsApp y transporta los mensajes según
+      sus propias condiciones.
+    </li>
+    <li>
+      <strong>Render</strong>, el proveedor de los servidores y la base de
+      datos, ubicados en Estados Unidos.
+    </li>
+    <li>
+      <strong>Autoridades</strong>, solo cuando la ley lo exige.
+    </li>
+  </ul>
+
+  <h2>Cómo los protegemos</h2>
+  <p>
+    La conexión con Izgad va cifrada (HTTPS). Las credenciales de WhatsApp se
+    guardan cifradas y las contraseñas, de forma que no se pueden leer. Los
+    datos de cada negocio están separados y cada usuario accede según su rol.
+    Ningún sistema es totalmente seguro, pero trabajamos para reducir los
+    riesgos.
+  </p>
+
+  <h2>Cuánto tiempo los guardamos</h2>
+  <p>
+    Mientras el negocio use Izgad o hasta que se pida su eliminación, salvo que
+    la ley obligue a conservarlos más tiempo. Las copias de seguridad pueden
+    contener los datos eliminados hasta que se renuevan.
+  </p>
+
+  <h2>Cookies</h2>
+  <p>
+    Izgad usa una cookie necesaria para mantener abierta la sesión de los
+    usuarios del negocio. No usa cookies de publicidad.
+  </p>
+
+  <h2 id="eliminar-datos">Cómo ver, corregir o eliminar tus datos</h2>
+  <p>
+    Escribí a <a href={`mailto:${business.email}`}>{business.email}</a> e indicá
+    qué necesitás, tu número de WhatsApp y el negocio con el que hablaste.
+    También podés pedírselo directamente al negocio.
+  </p>
+  <p>
+    Antes de responder podemos pedirte que confirmes que el número es tuyo. Si
+    el pedido es sobre datos de un negocio, lo coordinamos con él. Respondemos
+    en los plazos que fijan las leyes de protección de datos aplicables en
+    Argentina y Paraguay, y también podés reclamar ante la autoridad de tu país.
+  </p>
+  <p>
+    Eliminar los datos de Izgad no borra los mensajes de tu teléfono ni los que
+    conserve WhatsApp.
+  </p>
+
+  <h2>Cambios en esta política</h2>
+  <p>
+    Si la política cambia, publicamos la nueva versión en esta página con su
+    fecha.
+  </p>
+</IzgadLayout>
