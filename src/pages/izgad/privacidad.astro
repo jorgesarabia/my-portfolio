@@ -19,9 +19,9 @@ import { izgadBusiness as business } from "@/lib/izgad";
   <h2>Quién es responsable</h2>
   <p>
     Izgad es un producto de {business.legalName}, con domicilio en {
-      business.location
+      business.address
     }. Contacto:
-    <a href={`mailto:${business.email}`}>{business.email}</a>.
+    <a href={`mailto:${business.email}`}>{business.email}</a> o {business.phone}.
   </p>
   <p>
     Cuando le escribís por WhatsApp a un negocio que usa Izgad, ese negocio
