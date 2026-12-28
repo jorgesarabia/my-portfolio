@@ -1,13 +1,13 @@
-# Genera una versión y la sube a GitHub como release.
-# Se usa para crear una release manualmente desde el repositorio.
-# (Dispara el workflow de deploy al publicar una versión)
+# Tags main with the package.json version and creates the GitHub release.
+# Run manually, selecting the main branch. It does not deploy: the push to main already did.
 name: Perform Release
 
 on:
   workflow_dispatch:
 
 jobs:
-  deploy:
+  release:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code

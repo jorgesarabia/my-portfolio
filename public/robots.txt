@@ -1,0 +1,7 @@
+# Meta's link crawler must be able to read the Izgad pages (app settings and review).
+User-agent: facebookexternalhit
+Allow: /
+
+# Everyone else: skip the Izgad pages.
+User-agent: *
+Disallow: /izgad
