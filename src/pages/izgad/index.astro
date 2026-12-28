@@ -43,8 +43,14 @@ import { izgadBusiness as business } from "@/lib/izgad";
 
   <h2>Datos del negocio</h2>
   <dl>
-    <div><dt>Responsable</dt><dd>{business.legalName}</dd></div>
-    <div><dt>Ubicación</dt><dd>{business.location}</dd></div>
+    <div><dt>Nombre legal</dt><dd>{business.registeredName}</dd></div>
+    <div><dt>Dirección</dt><dd>{business.address}</dd></div>
+    <div>
+      <dt>Teléfono</dt>
+      <dd>
+        <a href={`tel:${business.phone.replaceAll(" ", "")}`}>{business.phone}</a>
+      </dd>
+    </div>
     <div>
       <dt>Email</dt>
       <dd><a href={`mailto:${business.email}`}>{business.email}</a></dd>
